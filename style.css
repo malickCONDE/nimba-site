@@ -1,0 +1,65 @@
+/* Styles de base */
+body {
+    scroll-behavior: smooth;
+}
+
+/* Animation pour le bouton de défilement */
+.animate-bounce {
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-20px);
+    }
+    60% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Effet de zoom sur les images de la galerie */
+.gallery-image {
+    transition: transform 0.5s ease;
+}
+
+.gallery-image:hover {
+    transform: scale(1.05);
+}
+
+/* Styles pour les cartes de service */
+.service-card {
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Styles pour le menu mobile */
+#mobile-menu {
+    transition: all 0.3s ease;
+}
+
+/* Styles pour les FAQ */
+.faq-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+.faq-content.open {
+    max-height: 500px; /* Ajustez selon le contenu */
+}
+
+/* Styles pour la carte interactive */
+.map-region {
+    transition: all 0.3s ease;
+}
+
+.map-region:hover {
+    transform: scale(1.05);
+    background: opacity 1px;;
+}
